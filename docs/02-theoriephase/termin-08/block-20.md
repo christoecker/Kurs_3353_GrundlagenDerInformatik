@@ -104,10 +104,9 @@ den neuen Funktionen bleibt. In Schritt 4 holen wir das nach.
 
 Jetzt schauen wir uns an, was tatsächlich in der Datei steht. Öffnet
 `messwerte.dat` in einem Hex-Editor, zum Beispiel mit dem kostenlosen
-Programm HxD (per Websuche leicht zu finden). Alternativen sind die
+Programm HxD. Alternativen sind die
 Erweiterung „Hex Editor“ in VS Code oder Visual Studio selbst: Datei
-öffnen und dann über „Öffnen mit …“ den Binär-Editor wählen. Dürft ihr auf
-eurem Rechner nichts installieren, fragt die Lehrperson. Ein Hex-Editor
+öffnen und dann über „Öffnen mit …“ den Binär-Editor wählen. Ein Hex-Editor
 zeigt links die Position (Offset), in der Mitte die Bytes als
 Hexadezimalzahlen und rechts die Zeichen dazu:
 
